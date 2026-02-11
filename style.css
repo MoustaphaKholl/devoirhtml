@@ -1,0 +1,159 @@
+body{
+    background-color: white;
+}
+
+header{
+display: flex;
+justify-content: space-between;
+box-sizing: border-box;
+background-color: rgb(230, 224, 224);
+padding: 10px;
+position: fixed;
+width: 100%;
+}
+a{
+    text-decoration: none;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+}
+.headerlogo{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.logo{
+    display: flex;
+}
+h1{
+    text-align: center;
+    padding: 25px;
+}
+h2{
+    color: red;
+}
+
+.p{
+    text-align: center;
+    color: black;
+    padding: 50px;
+    text-align: center;
+}
+.rouge-blanc{
+ padding: 50px;
+ display: flex;
+ margin: 15px;
+ 
+}
+.rouge{
+    height: 40px;
+    width: 110px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.blanc{
+    height: 40px;
+    width: 110px;
+    margin-left: 5px;
+    color: red;
+    background-color: rgb(190, 182, 182);
+    border-radius: 5px;
+    border: none;
+}
+.partie1{
+    display: flex;
+}
+.gauche{
+    max-width: 50%;
+}
+.droite{
+    max-width: 50%;
+    margin: 50px;
+    margin-left: 36%;
+}
+.droite img{
+
+width: 400px;
+height: 500px;
+border: 5px solid black;
+border-radius: 7px;
+}
+
+.image5{
+    display: flex;
+    margin: 50px;
+    gap: 70px;
+    margin-left: 9%;
+}
+.gauche2{
+     max-width: 50%;
+}
+.droite2{
+    max-width: 50%;
+    margin: 50px;
+    margin-left: 36%;
+}
+.gauche2 img{
+    display: flex;
+    margin: 50px;
+    width: 300px;
+    height: 250px;
+    gap: 40px;
+} 
+.about{
+    display: flex;
+}
+.fieldset1{
+    display: flex;
+    gap: 60px;
+    text-align: center;
+    margin-left: 10%;
+    height: 300px;
+}
+.partie5{
+    margin-top: 22%;
+    display: flex;
+    gap: 100px;
+    margin-left: 9%;
+}
+h3{
+    text-align: center;
+}
+h5{
+  text-align: center;
+}
+.p1{
+  text-align: center;
+}
+
+footer{
+    
+    height: auto;
+    color: black;
+}
+.footer1{
+    display: flex;
+    gap: 150px;
+    align-items: center;
+    background-color: rgb(240, 238, 235);
+    width: 100%;
+    color: black;
+}
+.box{
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+hr{
+    background-color: red;
+    height: 3px;
+}
+.subs{
+    padding: 5px;
+    background-color: red;
+    border-radius: 10px;
+    width: 180px;
+}
